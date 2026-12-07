@@ -1,0 +1,15 @@
+Aim : Write a c program to find the temp = a, a = b, b = temp
+#include <stdio.h>
+int main()
+{
+int a,b,temp;
+printf("26P61A05X3 Enter two number:");
+scanf("%d%d", &a, &b);
+temp = a;
+a = b;
+b = temp;
+printf("After Swapping");
+printf("a = %d \n",a);
+printf("b = %d \n",b);
+return 0;
+}
