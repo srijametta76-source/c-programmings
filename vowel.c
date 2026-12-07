@@ -1,0 +1,42 @@
+Aim:write a C program to display a given string and count the number of vowels, consonants, and integers (digits) present in the string.
+
+
+#include <stdio.h>
+
+int main()
+{
+    char str[100];
+    int i, vowels = 0, consonants = 0, digits = 0;
+
+    printf(" 26P61A05X3 Enter a string:");
+    fgets(str, sizeof(str), stdin);
+
+    for(i = 0; str[i] != '\0'; i++)
+    {
+        if(str[i] == 'a' || str[i] == 'e' ||
+           str[i] == 'i' || str[i] == 'o' ||
+           str[i] == 'u' || str[i] == 'A' ||
+           str[i] == 'E' || str[i] == 'I' ||
+           str[i] == 'O' || str[i] == 'U')
+        {
+            vowels++;
+        }
+        else if((str[i] >= 'a' && str[i] <= 'z') ||
+                (str[i] >= 'A' && str[i] <= 'Z'))
+        {
+            consonants
+
+        }
+        else if(str[i] >= '0' && str[i] <= '9')
+        {
+            digits++;
+        }
+    }
+
+    printf("Given string: %s\n", str);
+    printf("Vowels = %d\n", vowels);
+    printf("Consonants = %d\n", consonants);
+    printf("Integers = %d\n", digits);
+
+    return 0;
+}
